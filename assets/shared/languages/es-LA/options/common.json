@@ -1,0 +1,110 @@
+{
+  "$schema": 1,
+  "$namespace": "options",
+  "common": {
+    "title": "Opciones",
+    "presence": "Menú de opciones"
+  },
+  "mobile_controls_tip": "Presione {1} para ir al menú de controles móviles",
+  "controls": {
+    "keyboard_short": "CONTROL",
+    "rebinding": "Asignando: {1}",
+    "rebinding_help": "Mantén pulsado {1} para cancelar.\nMantén pulsado {2} para borrar."
+  },
+  "categories": {
+    "note_colors": {
+      "name": "Colores de nota",
+      "description": "Cambia los colores de las notas y sus efectos."
+    },
+    "controls": {
+      "name": "Controles",
+      "description": "Cambia las asignaciones del teclado y del gamepad."
+    },
+    "adjust_delay_and_combo": {
+      "name": "Ajustar retardo y combo",
+      "description": "Ajusta el retardo de las notas, el desfase de calificación y la posición del combo."
+    },
+    "graphics": {
+      "name": "Gráficos",
+      "description": "Cambia la configuración de rendimiento y renderizado."
+    },
+    "visuals": {
+      "name": "Visuales",
+      "description": "Cambia el HUD, la cámara y las preferencias visuales."
+    },
+    "gameplay": {
+      "name": "Juego",
+      "description": "Cambia los modificadores y asistentes del juego."
+    },
+    "legacy": {
+      "name": "Heredado",
+      "description": "Cambia la configuración de compatibilidad del comportamiento antiguo de Psych/Plus."
+    },
+    "mod_security": {
+      "name": "Seguridad de mods",
+      "description": "Cambia las comprobaciones usadas al cargar mods."
+    },
+    "modchart": {
+      "name": "Modchart",
+      "description": "Cambia el comportamiento y la compatibilidad del modchart."
+    },
+    "language": {
+      "name": "Idioma",
+      "description": "Cambia el idioma activo."
+    },
+    "mobile": {
+      "name": "Móvil",
+      "description": "Cambia los controles móviles y el diseño."
+    }
+  },
+  "menus": {
+    "modchart": {
+      "title": "Configuración de modchart",
+      "presence": "Menú de opciones de Modchart"
+    },
+    "legacy": {
+      "title": "Configuración heredada",
+      "presence": "Menú de configuración heredado"
+    },
+    "mod_security": {
+      "title": "Seguridad de mods",
+      "presence": "Seguridad de mods"
+    },
+    "gameplay": {
+      "title": "Configuración de juego",
+      "presence": "Menú de configuración del juego"
+    },
+    "graphics": {
+      "title": "Configuración de gráficos",
+      "presence": "Menú de configuración de gráficos"
+    },
+    "visuals": {
+      "title": "Configuración de imágenes",
+      "presence": "Ajustes visuales"
+    },
+    "language": {
+      "title": "Idioma",
+      "presence": "Menú de idioma"
+    },
+    "controls": {
+      "presence": "Menú de controles"
+    },
+    "note_colors": {
+      "presence": "Menú de colores de nota"
+    },
+    "classic_note_colors": {
+      "presence": "Menú de colores de notas clásicas",
+      "channels": "Tono Saturación Brillo"
+    },
+    "offset": {
+      "presence": "Menú de offsets"
+    },
+    "mobile": {
+      "title": "Configuración móvil",
+      "presence": "Menú de configuración móvil"
+    },
+    "mod_settings": {
+      "presence": "Ajustes del mod ({1})"
+    }
+  }
+}

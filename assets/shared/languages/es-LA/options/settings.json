@@ -1,0 +1,514 @@
+{
+  "$schema": 1,
+  "$namespace": "options.settings",
+  "abbreviate_score": {
+    "name": "Puntuación abreviada",
+    "description": "Si está activado, la puntuación se abreviará (por ejemplo, 10,00K, 1,00M)."
+  },
+  "accent_color": {
+    "name": "Color de acento:",
+    "description": "Elige un color de acento predefinido o abre el selector de color personalizado.",
+    "values": {
+      "purple": "Púrpura",
+      "teal": "Verde azulado",
+      "rose": "Rosa",
+      "amber": "Ámbar",
+      "indigo": "Índigo",
+      "green": "Verde",
+      "red": "Rojo",
+      "black": "Negro",
+      "custom": "Personalizado"
+    }
+  },
+  "align_receptors_to_hitbox": {
+    "name": "Alinear receptores al hitbox",
+    "description": "Si está activado, alinea los receptores móviles con los carriles del hitbox. Es útil en algunos diseños, pero puede afectar a los scripts."
+  },
+  "allow_phone_screensaver": {
+    "name": "Permitir reposo del teléfono",
+    "description": "Si está activado, el teléfono se suspendrá después de unos segundos de inactividad.\n(El tiempo depende de la configuración del teléfono)"
+  },
+  "anti_aliasing": {
+    "name": "Suavizado de bordes",
+    "description": "Si lo desactivas, se elimina el suavizado de bordes para mejorar el rendimiento,\na costa de bordes más dentados."
+  },
+  "auto_pause": {
+    "name": "Pausa automática",
+    "description": "Si está activado, el juego se pausa automáticamente cuando la ventana pierde el foco."
+  },
+  "bad_shit_combo_break": {
+    "name": "Bad/Shit rompen el combo",
+    "description": "Si está activado, las calificaciones Bad y Shit rompen el combo\ny cuentan como interrupciones del combo en lugar de solo fallos."
+  },
+  "bad_hit_window": {
+    "name": "Margen de acierto Bad",
+    "description": "Ajusta el margen de tiempo disponible\npara obtener \"Bad\", en milisegundos."
+  },
+  "break_timer": {
+    "name": "Temporizador",
+    "description": "Si está activado, aparece un temporizador cuando las siguientes notas están lejos."
+  },
+  "camera_zooms": {
+    "name": "Zooms de cámara",
+    "description": "Si está desactivado, la cámara no hará zoom al acertar una nota."
+  },
+  "window_border_on_hit": {
+    "name": "Color del borde al acertar",
+    "description": "Cambia el color del borde de la ventana al acertar una nota.\\n(Solo en Windows 11)"
+  },
+  "check_for_updates": {
+    "name": "Buscar actualizaciones",
+    "description": "En las versiones de lanzamiento, actívalo para buscar actualizaciones cuando inicies el juego."
+  },
+  "color_accessibility": {
+    "name": "Accesibilidad del color",
+    "description": "Seleccione varias opciones según su trastorno de daltonismo.",
+    "values": {
+      "none": "Ninguno",
+      "protanopia": "Protanopia",
+      "protanomaly": "Protanomalía",
+      "deuteranopia": "Deuteranopía",
+      "deuteranomaly": "Deuteranomalía",
+      "tritanopia": "Tritanopía",
+      "tritanomaly": "Tritanomalía",
+      "achromatopsia": "Acromatopsia",
+      "achromatomaly": "Acromatomalia"
+    }
+  },
+  "combo_and_rating_in_camgame": {
+    "name": "Combo y calificaciones en camGame",
+    "description": "Si está activado, el combo y las calificaciones se mostrarán en la capa camGame, en vez de camHUD."
+  },
+  "combo_stacking": {
+    "name": "Superponer combo y calificaciones",
+    "description": "Si está desactivado, las calificaciones y el combo no se superponen, ahorran memoria y son más fáciles de leer."
+  },
+  "disable_reset_button": {
+    "name": "Desactivar botón de reinicio",
+    "description": "Si está activado, el botón Reiniciar no tendrá efecto."
+  },
+  "discord_rich_presence": {
+    "name": "Actividad en Discord",
+    "description": "Elige actividad completa, solo el juego o desactiva la presencia en Discord.",
+    "values": {
+      "normal": "Normal",
+      "game_only": "Solo el juego",
+      "disabled": "Desactivado"
+    }
+  },
+  "downscroll": {
+    "name": "Downscroll",
+    "description": "Si está activado, las notas bajan en vez de subir."
+  },
+  "drag_character": {
+    "name": "Arrastrar personaje",
+    "description": "Si está activado, puedes mover un personaje arrastrándolo con el mouse o la pantalla táctil, como en Codename Engine."
+  },
+  "drag_stage_camera": {
+    "name": "Arrastrar cámara del escenario",
+    "description": "Si está desactivado, no podrás arrastrar la cámara del escenario con el mouse ni con la pantalla táctil.\nDesactívalo si prefieres el estilo clásico de Psych."
+  },
+  "dynamic_combo_digits": {
+    "name": "Dígitos de combo dinámicos",
+    "description": "El combo empieza con dos dígitos y solo\nal llegar a 100 pasa a mostrarse con tres dígitos."
+  },
+  "dynamic_controls_color": {
+    "name": "Colores dinámicos de controles",
+    "description": "Si está activado, el color de los controles móviles será el mismo que el de las notas.\n(Solo tiene efecto durante el juego)"
+  },
+  "enable_3d_cameras": {
+    "name": "Activar cámaras 3D",
+    "description": "Activa o desactiva la cámara 3D.\nDesactivarla puede mejorar el rendimiento al omitir las transformaciones 3D."
+  },
+  "end_countdown_seconds": {
+    "name": "Segundos de cuenta final",
+    "description": "Cuántos segundos antes de terminar la canción aparece la cuenta regresiva (10-30)."
+  },
+  "extra_controls": {
+    "name": "Controles adicionales",
+    "description": "Elige cuántos botones adicionales quieres.\nSe pueden usar en mecánicas con Lua o HScript.",
+    "values": {
+      "none": "NINGUNO",
+      "single": "UNO",
+      "double": "DOS"
+    }
+  },
+  "flashing_lights": {
+    "name": "Luces intermitentes",
+    "description": "¡Desmarca esta opción si eres sensible a las luces intermitentes!"
+  },
+  "peak_hit_window": {
+    "name": "Margen de acierto Peak!!",
+    "description": "Ajusta el margen de tiempo disponible\npara obtener \"Peak!!\", en milisegundos."
+  },
+  "fps_counter_mode": {
+    "name": "Modo contador de FPS",
+    "description": "Elige cuánta información de rendimiento se muestra arriba a la izquierda.",
+    "values": {
+      "hidden": "Oculto",
+      "visible_no_background": "Visible sin fondo",
+      "visible_with_background": "Visible con fondo",
+      "basic_debug": "Depuración básica",
+      "extended_debug": "Depuración extendida"
+    }
+  },
+  "framerate": {
+    "name": "FPS",
+    "description": "Bastante se explica por sí mismo, ¿no?"
+  },
+  "framerate_mode": {
+    "name": "Modo de FPS",
+    "description": "Elige cómo controla el motor el tiempo de actualización y renderizado.\nPsych conserva el comportamiento clásico del motor.",
+    "values": {
+      "psych": "Psych",
+      "fixed": "Fijo",
+      "interpolated": "Interpolado"
+    }
+  },
+  "fullscreen_mode": {
+    "name": "Modo de pantalla completa",
+    "description": "Sin bordes tiene un límite de 1080p para mejorar el rendimiento de los shaders. Borderless Fix usa la resolución nativa del monitor.",
+    "values": {
+      "borderless": "Sin bordes",
+      "borderless_fix": "Sin bordes corregido",
+      "exclusive": "Exclusivo"
+    }
+  },
+  "game_over_vibration": {
+    "name": "Vibración al perder",
+    "description": "Si está activado, el dispositivo vibrará al terminar la partida."
+  },
+  "ghost_tapping": {
+    "name": "Pulsaciones sin penalización",
+    "description": "Si está activado, pulsar teclas mientras no haya notas disponibles\nno contará como fallos."
+  },
+  "good_hit_window": {
+    "name": "Margen de acierto Good",
+    "description": "Ajusta el margen de tiempo disponible\npara obtener \"Good\", en milisegundos."
+  },
+  "gradient_time_bar": {
+    "name": "Degradado en barra de tiempo",
+    "description": "Si está activada, la barra de tiempo se coloreará según el icono del personaje."
+  },
+  "hardware_acceleration": {
+    "name": "Aceleración de hardware",
+    "description": "Si está activada, almacena las imágenes compatibles directamente en la GPU para reducir el uso de RAM y mejorar la estabilidad del renderizado, especialmente en Android.\nRecomendada para la mayoría de dispositivos."
+  },
+  "health_bar_opacity": {
+    "name": "Opacidad de la barra de vida",
+    "description": "Define la transparencia de la barra de salud y los iconos."
+  },
+  "hey_intro": {
+    "name": "Animación Hey! al iniciar",
+    "description": "Si está activado, BF y GF hacen automáticamente la animación Hey! cuando la cuenta regresiva dice ¡Go!"
+  },
+  "judgement_counter": {
+    "name": "Contador de calificaciones",
+    "description": "Muestra un contador de cada calificación y de los fallos durante la partida."
+  },
+  "hide_hud": {
+    "name": "Ocultar HUD",
+    "description": "Si está marcado, oculta la mayoría de los elementos del HUD."
+  },
+  "hide_sustain_splash": {
+    "name": "Ocultar efectos de notas largas",
+    "description": "Si está activado, oculta los efectos de las notas largas."
+  },
+  "legacy_pixel_hold_width": {
+    "name": "Anchura legacy de holds pixel",
+    "description": "Usa el ancho anterior de las holds pixel en lugar del 75 % de V-Slice."
+  },
+  "hitbox_design": {
+    "name": "Diseño de hitbox",
+    "description": "Elige cómo debería verse tu hitbox.",
+    "values": {
+      "no_gradient": "Sin gradiente",
+      "no_gradient_old": "Sin degradado (antiguo)",
+      "gradient": "Gradiente",
+      "hidden": "Oculto"
+    }
+  },
+  "hitbox_position": {
+    "name": "Posición del hitbox",
+    "description": "Si está activado, el hitbox se coloca en la parte inferior de la pantalla; si no, permanece arriba."
+  },
+  "icon_bounce_type": {
+    "name": "Rebote de los iconos",
+    "description": "Cambia la forma en que rebotan los íconos de salud.",
+    "values": {
+      "old": "Viejo",
+      "d_b": "D&B",
+      "nf": "NF",
+      "default": "Predeterminado",
+      "codename": "Codename"
+    }
+  },
+  "infinity_display": {
+    "name": "Vista de pantalla completa ampliada",
+    "description": "Ocupa toda la pantalla con el comportamiento tradicional de pantalla completa. Las pantallas panorámicas pueden estirar ligeramente la imagen, pero los mods conservan sus coordenadas."
+  },
+  "instant_window_close": {
+    "name": "Cierre instantáneo de ventana",
+    "description": "Si está activado, cerrar el juego lo hará salir al instante, sin fundido."
+  },
+  "key_viewer_color": {
+    "name": "Color del visor de teclas:",
+    "description": "Selecciona el color de los botones del visor de teclas.",
+    "values": {
+      "gray": "Gris",
+      "red": "Rojo",
+      "blue": "Azul",
+      "green": "Verde",
+      "purple": "Púrpura",
+      "orange": "Naranja",
+      "pink": "Rosa",
+      "cyan": "Cian",
+      "white": "Blanco",
+      "black": "Negro"
+    }
+  },
+  "launcher_auto_start": {
+    "name": "Autoinicio del launcher",
+    "description": "Si está activado, el launcher de Android inicia automáticamente el motor después de 3 segundos."
+  },
+  "performance_hit_effects": {
+    "name": "Efectos de acierto optimizados",
+    "description": "Utiliza efectos de acierto reutilizados para mejorar el rendimiento en móviles. El estilo NF y la superposición del combo no están disponibles mientras esté activado."
+  },
+  "low_quality": {
+    "name": "Baja calidad",
+    "description": "Si está activado, desactiva algunos detalles del fondo,\nreduce los tiempos de carga y mejora el rendimiento."
+  },
+  "middlescroll": {
+    "name": "Notas centradas",
+    "description": "Si está activado, centra las notas."
+  },
+  "mobile_controls_opacity": {
+    "name": "Opacidad de controles móviles",
+    "description": "Define la opacidad de los botones móviles (cuidado al ponerla en 0 y perderlos de vista)."
+  },
+  "mobile_trace_button": {
+    "name": "Botón de seguimiento móvil",
+    "description": "Si está activado, muestra el botón táctil de seguimiento en las versiones móviles."
+  },
+  "mod_security": {
+    "name": "Seguridad de mods",
+    "description": "Si está activado, analiza Lua/HScript y omite los scripts de mods que usan API sensibles no confiables."
+  },
+  "modchart_debug_overlay": {
+    "name": "Debug de Modchart",
+    "description": "Muestra estadísticas del renderizador de modcharts.\nEstá desactivado por defecto porque afecta al rendimiento."
+  },
+  "mods_storage_location": {
+    "name": "Ubicación de mods",
+    "description": "Elige dónde se guardan los mods y los archivos de Android.\nINTERNO usa el almacenamiento privado de la app; EXTERNO usa el almacenamiento público.",
+    "values": {
+      "internal": "INTERNO",
+      "external": "EXTERNO"
+    }
+  },
+  "nf_rating_style": {
+    "name": "Estilo de calificación NF",
+    "description": "Si está activado, las calificaciones y los números del combo aparecen en el mismo lugar, sin animación de vuelo o desvanecimiento."
+  },
+  "note_skins": {
+    "name": "Diseño de notas:",
+    "description": "Selecciona tu diseño de notas preferido."
+  },
+  "note_splash_opacity": {
+    "name": "Opacidad de efectos de notas",
+    "description": "¿Qué tan transparentes deben ser las Note Splashes?"
+  },
+  "note_splashes": {
+    "name": "Efectos de notas:",
+    "description": "Selecciona el efecto de nota preferido."
+  },
+  "opponent_notes": {
+    "name": "Notas del oponente",
+    "description": "Si no se marca, las notas del oponente se ocultan."
+  },
+  "optimize_hold_rendering": {
+    "name": "Optimizar notas largas",
+    "description": "Optimiza el renderizado de las notas largas para mejorar el rendimiento.\nNo se recomienda para modcharts complejos, ya que las notas largas pueden verse incorrectas."
+  },
+  "options_menu_style": {
+    "name": "Estilo del menú de opciones",
+    "description": "Cambia los menús de Opciones entre tarjetas Plus y Psych classic.",
+    "values": {
+      "plus": "Más",
+      "psych": "Psych"
+    }
+  },
+  "over_accuracy": {
+    "name": "Precisión superior al 100 %",
+    "description": "Si se marca, la reproducción perfecta puede llevar la precisión a más del 100%, hasta el 200% al final de la canción."
+  },
+  "pause_countdown": {
+    "name": "Cuenta regresiva al continuar",
+    "description": "Si está activado, al continuar una partida pausada se reproduce una cuenta regresiva como al inicio."
+  },
+  "pause_music": {
+    "name": "Música de pausa:",
+    "description": "¿Qué canción prefieres para la pantalla de pausa?",
+    "values": {
+      "none": "Ninguno",
+      "tea_time": "La hora del té",
+      "breakfast": "Desayuno",
+      "breakfast_(pico)": "Desayuno (Pico)"
+    }
+  },
+  "pop_up_score": {
+    "name": "Puntuación emergente",
+    "description": "Si está desactivado, acertar notas no mostrará avisos emergentes de calificación ni combo. Útil en dispositivos de gama baja."
+  },
+  "rating_offset": {
+    "name": "Desfase de calificación",
+    "description": "Cambia cuánto antes o después debes acertar para obtener \"Peak!!\".\nLos valores más altos requieren acertar más tarde."
+  },
+  "results_state_at_end": {
+    "name": "Mostrar resultados al terminar",
+    "description": "Si se desactiva, endSong no irá a ResultsState en Freeplay/Historia."
+  },
+  "rgb_notes": {
+    "name": "Notas RGB",
+    "description": "Si está desactivado, usa los colores de notas y los recursos originales del estilo Classic Psych 0.6.3."
+  },
+  "safe_frames": {
+    "name": "Fotogramas de tolerancia",
+    "description": "Cambia cuántos fotogramas tienes para\nacertar una nota antes o después."
+  },
+  "score_text_grow_on_hit": {
+    "name": "Texto de puntos al acertar",
+    "description": "Si se desactiva, el texto de puntuación no crecerá\ncada vez que aciertes una nota."
+  },
+  "script_deprecation_warnings": {
+    "name": "Avisos de API obsoletas",
+    "description": "Si está activado, las API obsoletas de compatibilidad de Lua/HScript mostrarán advertencias en la consola de depuración. Desactívalo para silenciar mods ruidosos."
+  },
+  "shaders": {
+    "name": "Shaders",
+    "description": "Si está desactivado, desactiva los shaders. Se usan para efectos visuales y pueden exigir mucho a la CPU en dispositivos de gama baja."
+  },
+  "show_android_launcher": {
+    "name": "Mostrar iniciador de Android",
+    "description": "Si está activado, el launcher de Android se abre antes que el motor.\nActívalo aquí si lo desactivaste desde el launcher."
+  },
+  "show_combo_numbers": {
+    "name": "Mostrar números del combo",
+    "description": "Si está desactivado, oculta los números emergentes del combo al acertar notas."
+  },
+  "show_combo_sprite": {
+    "name": "Mostrar imagen de COMBO",
+    "description": "Si está desactivado, oculta la imagen emergente COMBO al acertar notas."
+  },
+  "show_early_late": {
+    "name": "Mostrar Early/Late",
+    "description": "Muestra Early o Late en las esquinas de la calificación según si pulsaste antes o después."
+  },
+  "show_end_countdown": {
+    "name": "Mostrar cuenta final",
+    "description": "Si está activado, muestra una cuenta regresiva en los últimos segundos de la canción."
+  },
+  "show_hit_ms": {
+    "name": "Mostrar desfase en ms",
+    "description": "Muestra el desfase del acierto en milisegundos junto a la calificación."
+  },
+  "show_key_viewer": {
+    "name": "Mostrar visor de teclas",
+    "description": "Si está activado, muestra qué teclas se están pulsando."
+  },
+  "show_rating_sprite": {
+    "name": "Mostrar calificación",
+    "description": "Si está desactivado, oculta la imagen emergente de la calificación al acertar notas."
+  },
+  "gameplay_version": {
+    "name": "Mostrar versión al jugar",
+    "description": "Si está activado, muestra la versión durante el juego."
+  },
+  "show_watermark": {
+    "name": "Mostrar marca de agua",
+    "description": "Si está marcado, muestra la marca de agua en la pantalla."
+  },
+  "sick_hit_window": {
+    "name": "Margen de acierto Sick!",
+    "description": "Ajusta el margen de tiempo disponible\npara obtener \"Sick!\", en milisegundos."
+  },
+  "smooth_health_bar": {
+    "name": "Movimiento suave de vida",
+    "description": "Si está activado, la barra de salud se mueve con suavidad en vez de hacerlo al instante."
+  },
+  "sustains_as_one_note": {
+    "name": "Notas largas como una sola nota",
+    "description": "Si está activado, las notas largas no se pueden volver a pulsar si las fallas\ny cuentan como un solo acierto o fallo.\nDesactívalo si prefieres el sistema de entrada antiguo."
+  },
+  "system_score_multiplier": {
+    "name": "Multiplicador de puntos",
+    "description": "Elige el sistema de puntuación para los aciertos.",
+    "values": {
+      "psych": "Psych",
+      "codename": "Codename"
+    }
+  },
+  "time_bar": {
+    "name": "Barra de tiempo:",
+    "description": "¿Qué debería mostrar la barra de tiempo?",
+    "values": {
+      "time_left": "Tiempo restante",
+      "time_elapsed": "Tiempo transcurrido",
+      "song_name": "Nombre de la canción",
+      "disabled": "Desactivado"
+    }
+  },
+  "time_text_bump": {
+    "name": "Animar texto de tiempo al ritmo",
+    "description": "Si está desactivado, desactiva la animación de pulso del texto de tiempo al ritmo del compás."
+  },
+  "title_intro_video": {
+    "name": "Video de introducción",
+    "description": "Si está activado, reproduce el vídeo de introducción antes del título una vez por ejecución."
+  },
+  "touch_pointer": {
+    "name": "Indicador táctil",
+    "description": "Si está marcado, muestra una superposición de puntero táctil para tocar y arrastrar."
+  },
+  "uncap_fps": {
+    "name": "FPS sin límite",
+    "description": "Si está activado, permite que el renderizado sea lo más rápido posible mientras mantiene acotadas las actualizaciones.\nEs útil en pantallas de alta frecuencia, pero puede aumentar el uso de batería/GPU."
+  },
+  "use_peak_rating": {
+    "name": "Usar calificación Peak",
+    "description": "Si está activado, añade la calificación más exigente \"Peak!!\" por encima de Sick."
+  },
+  "use_psych_freeplay": {
+    "name": "Usar Freeplay de Psych",
+    "description": "Si está activado, usa el modo clásico de Freeplay de Psych Engine en vez del de PlusEngine."
+  },
+  "use_psych_score_text": {
+    "name": "Usar puntos de Psych",
+    "description": "Si está activado, mantiene el formato original de puntuación de Psych Engine durante el juego."
+  },
+  "vanilla_transition": {
+    "name": "Transición clásica de Psych",
+    "description": "Si está activado, usa la transición clásica de Psych Engine en vez de la personalizada."
+  },
+  "vsync": {
+    "name": "VSync",
+    "description": "Si está activado, habilita VSync y evita el tearing a costa de limitar los FPS a la frecuencia de actualización del monitor.\nReinicia el juego para aplicarlo por completo."
+  },
+  "windows_gdi_effects": {
+    "name": "Efectos GDI de Windows",
+    "description": "Permite efectos GDI de escritorio de Windows. Mantenlo deshabilitado a menos que quieras explícitamente que los mods los usen."
+  },
+  "z_axis_scale": {
+    "name": "Escala del eje Z",
+    "description": "Escala los valores del eje Z para controlar la profundidad percibida.\nLos valores más altos aumentan la profundidad, los valores más bajos la aplanan."
+  },
+  "difficulty_source": {
+    "name": "Origen de dificultades",
+    "description": "Elige el JSON de la semana o los charts de la carpeta de la canción.",
+    "values": {
+      "charts": "Archivos de charts",
+      "week_json": "JSON de semana"
+    }
+  }
+}

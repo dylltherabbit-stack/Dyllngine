@@ -1,0 +1,40 @@
+{
+  "$schema": 1,
+  "$namespace": "editors.note_splash",
+  "ui": {
+    "add_update": "Agregar/Actualizar",
+    "animation_name": "Nombre de la animación:",
+    "animation_prefix": "Prefijo de animación:",
+    "animations": "Animaciones:",
+    "blue": "Azul:",
+    "color_to_replace": "Color a reemplazar:",
+    "convert_txt": "Convertir TXT",
+    "do_not_replace": "No reemplazar",
+    "green": "Verde:",
+    "image": "Imagen:",
+    "indices_optional": "Índices (OPCIONAL):",
+    "maximum_fps": "FPS máximo:",
+    "minimum_fps": "FPS mínimo:",
+    "note_data": "Datos de nota:",
+    "red": "Rojo:",
+    "reload_image": "Recargar imagen",
+    "remove": "Eliminar",
+    "replacing_color": "Color de reemplazo:",
+    "save": "Guardar",
+    "scale": "Escala:",
+    "template": "Plantilla"
+  },
+  "presence": {
+    "title": "Editor de Note Splash"
+  },
+  "help": {
+    "open": "{1} - Ayuda",
+    "mobile": "Toca una nota\npara generar un Splash\n\nTeclas de flecha: mover el desplazamiento\nMantén Z para moverlos 10 veces más rápido\n\n\nC - Copiar el desplazamiento actual\nV - Pegar el desplazamiento copiado en el Splash actual\nPor cada 4 datos de notas posteriores\nse añade un conjunto adicional de animaciones",
+    "desktop": "Haz clic en una nota o pulsa la barra espaciadora\npara generar un Splash\n\nTeclas de flecha: mover el desplazamiento\nMantén Mayús para moverlos 10 veces más rápido\n\n\nCtrl + C - Copiar el desplazamiento actual\nCtrl + V - Pegar el desplazamiento copiado en el Splash actual\nCtrl + R - Restablecer el desplazamiento actual\nPor cada 4 datos de notas posteriores\nse añade un conjunto adicional de animaciones"
+  },
+  "tabs": {
+    "animation": "Animación",
+    "properties": "Propiedades",
+    "shader": "Shader"
+  }
+}

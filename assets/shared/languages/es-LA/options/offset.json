@@ -1,0 +1,24 @@
+{
+  "$schema": 1,
+  "$namespace": "options.offset",
+  "beat_hit": "¡Golpea al compás!",
+  "current_offset": "Compensación actual: {1} ms",
+  "switch": "(Pulsa {1} para cambiar)",
+  "modes": {
+    "note_delay": "Retardo de notas/compás",
+    "combo": "Posición del combo",
+    "keyviewer": "Desfase del visor de teclas",
+    "hit_ms": "Desfase de precisión en ms"
+  },
+  "combo": {
+    "rating_offset": "Desfase de calificación:",
+    "numbers_offset": "Desfase de números:"
+  },
+  "keyviewer": {
+    "position_offset": "Posición del visor de teclas:",
+    "color": "Color del visor de teclas:"
+  },
+  "hit_ms": {
+    "preview": "Avance:"
+  }
+}
